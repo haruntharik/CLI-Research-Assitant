@@ -34,7 +34,6 @@ def format_report(response: dict) -> str:
             "",
         ]
 
-    # Metadata
     usage = response.get("usage") or {}
     lines += [
         "META",
