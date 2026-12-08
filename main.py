@@ -8,10 +8,8 @@ from colorama import Fore, Style, init
 from dotenv import load_dotenv
 from search.research import run_research
 
-load_dotenv()  # must run before importing research
+load_dotenv()
 init(autoreset=True)
-
-
 
 stop_event = threading.Event()
 
