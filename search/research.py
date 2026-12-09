@@ -1,7 +1,7 @@
 import os
 from tavily import TavilyClient
 
-client = TavilyClient("Place The API KEY HERE")
+client = TavilyClient("Place The API KEY")
 
 def run_research(question: str) -> str:
     response = client.search(
