@@ -12,7 +12,6 @@ load_dotenv()
 init(autoreset=True)
 
 stop_event = threading.Event()
-#Update Added
 
 def loading_animation():
     symbols = ["◐", "◓", "◑", "◒"]
